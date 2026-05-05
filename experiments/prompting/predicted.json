@@ -1,0 +1,612 @@
+[
+  {
+    "id": "6b6f0ca0-0c05-4887-ae6f-1ff96ed9208b",
+    "likelihood": "75%",
+    "encounter_note": "The patient is a 61-year-old male with a serum PSA level of 20.0 ng/mL, which is significantly elevated. A PSA density of 0.52 ng/mL/mL, combined with a prostate volume of 38.0 mL, also indicates a heightened risk. While some patients with elevated PSA may not have clinically significant cancer, the combination of high PSA, density, and age suggests a strong likelihood of significant disease presence."
+  },
+  {
+    "id": "0e9b6617-3d55-4813-a47f-49f5e998122d",
+    "likelihood": "40%",
+    "encounter_note": "The patient's age and elevated PSA level suggest a higher risk for prostate cancer. A PSA of 9.3 ng/mL is above the typical threshold for concern, and while the PSAd of 0.25 ng/mL/mL is moderate, the prostate volume is normal. These factors indicate a significant possibility of clinically relevant prostate cancer, but further diagnostic evaluation is needed for a definitive determination."
+  },
+  {
+    "id": "3826c329-fcd2-4213-bac4-340bcb059584",
+    "likelihood": "65%",
+    "encounter_note": "This patient is 76 years old and has elevated PSA levels (9.3 ng/mL), which suggests a higher likelihood of prostate cancer. The PSA density of 0.22 ng/mL/mL may indicate a significant risk, particularly when combined with the prostate volume of 42.0 mL. While these factors suggest a concerning clinical picture, they do not guarantee cancer presence, leading to a moderate likelihood estimate."
+  },
+  {
+    "id": "a8b65c6c-af9b-42c1-94a8-9545f2d8071d",
+    "likelihood": "65%",
+    "encounter_note": "The patient is 73 years old, presenting with an elevated PSA level of 15.2 ng/mL, which is above the normal threshold. The PSA density of 0.15 ng/mL/mL is within a range that can indicate disease presence. Although the prostate volume of 79.0 mL is larger than average, the combination of high PSA levels and density raises the likelihood of clinically significant prostate cancer. However, age and volume also play a role in interpretation."
+  },
+  {
+    "id": "9faad9d9-a320-44a4-b492-227e2799a210",
+    "likelihood": "75%",
+    "encounter_note": "The patient's PSA level of 9.8 ng/mL is elevated, with a PSA density indicating a higher risk for prostate cancer, especially given the prostate volume of 58.0 mL. While PSA levels can be influenced by benign conditions, the combination of increased PSA and density suggests a significant likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "39fb6c6d-3ab5-450b-84cc-bd3aa8c728f1",
+    "likelihood": "30%",
+    "encounter_note": "The patient is a 66-year-old male with moderate PSA and PSA density levels, which may indicate an increased risk for prostate cancer. However, without other risk factors such as family history, genetic predisposition, or higher PSA values, the likelihood of clinically significant prostate cancer remains moderate. This level suggests some risk, but not strongly indicative of cancer compared to higher PSA levels or densities."
+  },
+  {
+    "id": "31c93213-43f5-4027-9ae2-ba51e261a0bc",
+    "likelihood": "75%",
+    "encounter_note": "The patient is a 61-year-old male with a high PSA level (23.0 ng/mL), which is significantly above the normal range, and a PSA density of 0.39 ng/mL per mL, indicating potential disease. The prostate volume of 60.0 mL also suggests a greater likelihood of cancer, especially given the elevated PSA. While age and PSA levels commonly correlate with higher cancer risk, the combination of these factors suggests a strong likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "f61c32c2-6c82-4b89-9871-fe1ce3f42bf5",
+    "likelihood": "25%",
+    "encounter_note": "The patient's PSA level of 4.4 ng/mL is within the range where prostate cancer can be considered, but it is not definitively high. The PSAd of 0.12 ng/mL/mL suggests a moderate likelihood, as a higher PSAd typically raises concern for clinically significant disease. However, prostate volume of 34.0 mL is not excessively large, which can lower the suspicion of prostate cancer. Therefore, while there is some risk, the overall likelihood remains moderate."
+  },
+  {
+    "id": "12ed3078-b70d-4f70-b0c9-88fdec3940c7",
+    "likelihood": "85%",
+    "encounter_note": "The patient's elevated PSA level of 22.0 ng/mL is significantly higher than the normal range, indicating a higher likelihood of prostate cancer. The PSA density of 0.63 ng/mL/mL, while not definitive, supports the suspicion as it suggests that the PSA level is high relative to the prostate size. Given these factors along with the patient's age, the likelihood of clinically significant prostate cancer is substantial."
+  },
+  {
+    "id": "57faa6f9-d9a1-4149-bf99-77247b62b8cd",
+    "likelihood": "85%",
+    "encounter_note": "The patient's high serum PSA level (49.42 ng/mL) is significantly above the normal range, indicating increased risk for prostate cancer. Additionally, a PSA density of 0.8 ng/mL/mL suggests a potential presence of cancer, as higher densities are often associated with malignancy. Combining these factors, along with the patient's age of 71, leads to a high likelihood (85%) of harboring clinically significant prostate cancer."
+  },
+  {
+    "id": "77421a20-4e4b-435d-b5f7-e94b0709fb64",
+    "likelihood": "30%",
+    "encounter_note": "The PSA level of 5.3 ng/mL is slightly above the commonly used threshold of 4.0 ng/mL for suspicion of prostate cancer, but not significantly elevated. The prostate volume of 48.0 mL is within normal limits for a male of this age; however, PSA density of 0.11 ng/mL/mL is below the 0.15 ng/mL/mL threshold often associated with increased risk for clinically significant prostate cancer. Thus, these features suggest a moderate likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "c2ce249a-6f1a-423c-a0f2-9f5b6f96b4b8",
+    "likelihood": "25%",
+    "encounter_note": "The patient's age and elevated PSA level suggest a higher risk for prostate-related conditions. However, a PSA density of 0.08 ng/mL/mL is relatively low and indicates a lower risk for clinically significant prostate cancer compared to higher densities. The prostate volume also adds context, but with these specific values, the likelihood of significant cancer is moderate."
+  },
+  {
+    "id": "70ff9f40-c8cd-4393-8f44-3553a456ae47",
+    "likelihood": "75%",
+    "encounter_note": "The patient's age (63 years) and elevated PSA level (23.0 ng/mL) indicate a higher risk for prostate cancer. A PSA density of 0.56 ng/mL/mL, while elevated, is still somewhat moderate; however, the combination of a high PSA level and age raises the likelihood of significant prostate cancer to around 75%. Overall, the elevated PSA and prostate size suggest a significant chance of malignancy, though not definitive."
+  },
+  {
+    "id": "007cfaf8-e330-46d3-bdae-3baaf8025064",
+    "likelihood": "65%",
+    "encounter_note": "The patient's age and elevated PSA level of 9.0 ng/mL suggest a higher risk for prostate cancer. While PSA density of 0.16 ng/mL/mL is moderate, the prostate volume is relatively large at 57.66 mL, complicating the interpretation. However, the combination of a high PSA and older age implies a significant likelihood of clinically significant prostate cancer, hence a 65% likelihood."
+  },
+  {
+    "id": "4b3ead74-bfb7-429e-af35-dcb0128e3a39",
+    "likelihood": "45%",
+    "encounter_note": "The patient's elevated PSA level (normal is generally <4.0 ng/mL) raises suspicion for prostate pathology. The PSA density (0.12 ng/mL/mL) is relatively low given the prostate volume (104.0 mL), suggesting that the likelihood of significant cancer is moderated. Older age increases risk, but the combination of PSA level and density indicates a moderate likelihood rather than higher, which would be expected with higher PSA density."
+  },
+  {
+    "id": "aceefddf-91f6-4286-81b2-a096cd59f3b1",
+    "likelihood": "25%",
+    "encounter_note": "The patient is 69 years old, which increases the risk for prostate cancer. While a PSA level of 7.4 ng/mL is elevated, the PSAd of 0.12 ng/mL/mL is relatively low, suggesting that prostate volume is high relative to PSA. This combination results in a moderate likelihood rather than a high one for clinically significant prostate cancer."
+  },
+  {
+    "id": "6130baee-61f4-451a-91e4-0f5f49cd1a50",
+    "likelihood": "25%",
+    "encounter_note": "The PSA level of 4.5 ng/mL is within the borderline range for prostate cancer, where values above 4 ng/mL warrant further investigation. The PSA density of 0.1 ng/mL/mL is relatively low, indicating that the PSA level is not highly elevated in relation to prostate size. The prostate volume of 52.0 mL suggests that, while the patient may have an increased PSA level, the low density and age may decrease the likelihood of clinically significant cancer. Therefore, the likelihood of having clinically significant prostate cancer is estimated to be around 25%."
+  },
+  {
+    "id": "475c5fc0-7d73-42e9-bb73-13f8c1a87aed",
+    "likelihood": "45%",
+    "encounter_note": "The patient has a PSA level above the typical threshold (4.0 ng/mL), but the PSA density of 0.43 ng/mL per mL and prostate volume of 18.0 mL suggest a moderate likelihood of clinically significant prostate cancer. In general, higher PSA levels and densities correlate with increased cancer risk, but the patient's prostate volume mitigates this somewhat, suggesting an intermediate likelihood."
+  },
+  {
+    "id": "4e90cfcf-cdf9-43c0-a4bd-d5bd99fe9da5",
+    "likelihood": "30%",
+    "encounter_note": "The patient is older and has an elevated PSA level, which are known risk factors for prostate cancer. However, the PSA density is relatively low (0.23), and the prostate volume is moderate (27.0 mL), which may lower the likelihood of clinically significant cancer compared to patients with higher PSA densities or larger prostates. Thus, while there is a notable risk, it is mitigated by the PSA density."
+  },
+  {
+    "id": "a3089179-654b-4761-9b4e-b7621259f590",
+    "likelihood": "25%",
+    "encounter_note": "While a PSA level of 4.53 ng/mL is above the typical threshold for concern, the PSA density of 0.12 ng/mL per mL and the prostate volume of 41.0 mL suggest that the elevated PSA may be related more to benign prostatic hyperplasia rather than clinically significant prostate cancer. Similar cases show that lower PSA densities relative to prostate volume often result in lower probabilities of significant cancer."
+  },
+  {
+    "id": "80130584-5897-4219-831f-7b8a536d06e5",
+    "likelihood": "25%",
+    "encounter_note": "The patient's age and elevated PSA level suggest potential prostate issues, while a PSA density of 0.07 ng/mL/mL is relatively low. Given the large prostate volume, these factors may indicate a lower likelihood of clinically significant prostate cancer compared to cases with higher PSA densities or smaller prostate volumes, resulting in a likelihood of 25%."
+  },
+  {
+    "id": "fe0f2517-294e-4d62-b32d-556a84bd7315",
+    "likelihood": "75%",
+    "encounter_note": "The patient is an older male with a serum PSA level above the common threshold for suspicion of prostate cancer (usually >4 ng/mL). The PSA density of 0.52 ng/mL/mL also suggests a higher likelihood of clinically significant disease, as a PSA density >0.15 ng/mL/mL is often considered a risk factor. Combined with the prostate volume of 31.0 mL, these features indicate a higher likelihood of harboring significant prostate cancer."
+  },
+  {
+    "id": "32b2a0bb-adc8-4e91-9ab0-cfbc2f6eab39",
+    "likelihood": "25%",
+    "encounter_note": "The patient's PSA level of 7.6 ng/mL is elevated, which raises suspicion for prostate cancer. However, the PSA density of 0.26 ng/mL per mL is relatively low, suggesting that not all elevated PSAs indicate cancer. With a prostate volume of 30.0 mL, the risk remains for clinically significant cancer, but other factors such as age and individual health must also be considered. Therefore, while there is a notable risk, it is lower than average, hence the 25% likelihood."
+  },
+  {
+    "id": "b7066212-d1ed-4b99-8f1b-d9809a6cb54d",
+    "likelihood": "85%",
+    "encounter_note": "The elevated PSA level of 36.0 ng/mL is significantly above the normal range, indicating a high likelihood of prostate pathology. A PSA density of 1.1 ng/mL/mL is also suggestive of possible malignancy, especially when considering the prostate volume of 33.4 mL. The combination of these factors often correlates with a higher likelihood of clinically significant prostate cancer, justifying the 85% likelihood."
+  },
+  {
+    "id": "c5060b1b-a7cd-4d20-b5e8-56ea3ea04bc3",
+    "likelihood": "30%",
+    "encounter_note": "The elevated PSA level of 8.0 ng/mL is above the typical threshold of 4.0 ng/mL, suggesting a higher likelihood of prostate cancer. However, the PSA density of 0.14 ng/mL/mL, when considering a prostate volume of 57.0 mL, indicates that the PSA level may be elevated due to benign prostatic hyperplasia rather than malignancy. Therefore, while there is a moderate risk based on the PSA level, the overall likelihood of clinically significant cancer is reduced due to the PSA density and prostate volume, leading to an estimated likelihood of 30%."
+  },
+  {
+    "id": "acb2caae-a956-48b8-89b7-bd46376d7fcc",
+    "likelihood": "65%",
+    "encounter_note": "The patient's age and elevated PSA level (13.7 ng/mL) suggest a higher risk for prostate cancer. The calculated PSA density of 0.38 ng/mL per mL is above the typical threshold, which is often used to differentiate between benign conditions and significant cancer. However, with a prostate volume of 39.0 mL, there may be some potential for benign prostatic hyperplasia contribution to the elevated PSA. Overall, these factors indicate a moderate to high likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "f29c1176-9a30-4b57-a1b0-bf88109573d0",
+    "likelihood": "35%",
+    "encounter_note": "The patient's age of 60 and male sex are factors that increase the likelihood of prostate cancer. A PSA level of 7.0 ng/mL is elevated, but PSA density and prostate volume suggest a lower risk for significant cancer compared to higher density values. Therefore, while there is a notable risk, it is moderated by PSA density."
+  },
+  {
+    "id": "3f410877-bb12-4903-b09d-a03da232e75c",
+    "likelihood": "25%",
+    "encounter_note": "The patient's PSA level of 6.0 ng/mL is slightly elevated but not definitively indicative of cancer, particularly as it's below the common threshold of 10 ng/mL. His PSA density of 0.41 ng/mL/mL suggests a lower risk, as PSA densities above 0.15 ng/mL/mL are typically associated with a higher likelihood of significant prostate cancer. Additionally, the prostate volume of 31.0 mL is moderate, which could dilute PSA levels. Together, these factors suggest a moderate likelihood rather than a high one."
+  },
+  {
+    "id": "40ab63b2-2baf-4a42-a262-3b603de51794",
+    "likelihood": "25%",
+    "encounter_note": "The patient has a PSA level of 6.1 ng/mL, which is above the commonly used threshold of 4 ng/mL for concern, but not significantly elevated. The PSA density of 0.13 ng/mL per mL is within the lower range, often suggesting a lower likelihood of significant cancer risk. However, the prostate volume is enlarged at 47.0 mL, which can complicate the interpretation. While age is a risk factor, the combination of these features indicates a moderate risk, leading to an estimated 25% likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "7af4b685-b78e-4150-a4d0-55f17e735f4b",
+    "likelihood": "68%",
+    "encounter_note": "The patient is a 61-year-old male with an elevated PSA level of 9.6 ng/mL, which is above the generally accepted threshold for concern. Although the prostate volume is larger than average at 108.0 mL, resulting in a lower PSA density of 0.08 ng/mL/mL, elevated PSA levels at this age still indicate a significant likelihood of prostate cancer. The combination of elevated PSA and age increases the likelihood of clinically significant prostate cancer despite the lower PSA density."
+  },
+  {
+    "id": "95090f69-da3e-429a-816c-fc9ecd814187",
+    "likelihood": "75%",
+    "encounter_note": "The patient is 69 years old with elevated PSA levels (21.3 ng/mL) and a reasonable PSA density (0.69 ng/mL/mL) based on a prostate volume of 30.0 mL. This combination of factors suggests a higher likelihood of clinically significant prostate cancer, as both elevated PSA levels and increased PSA density are associated with a greater risk of malignancy."
+  },
+  {
+    "id": "01896ab3-e585-4acc-8ad9-550f48053333",
+    "likelihood": "60%",
+    "encounter_note": "The patient's elevated PSA level of 7.6 ng/mL, in conjunction with a PSAd of 0.19 and a prostate volume of 40.0 mL, suggests a moderate likelihood of clinically significant prostate cancer. While elevated PSA levels can indicate various prostate conditions, the PSAd provides a more refined estimate, with values above 0.15 typically raising concern. Given the patient's age and these values, there is a 60% likelihood of harboring clinically significant disease."
+  },
+  {
+    "id": "45a74cee-30f2-491a-a8eb-bf117de9c04b",
+    "likelihood": "85%",
+    "encounter_note": "The patient is a 73-year-old male with a very high PSA level of 113.0 ng/mL, which is significantly above the typical threshold for concern. Additionally, a PSAD of 2.61 ng/mL per mL indicates a high likelihood of malignancy, especially given the prostate volume of 43.0 mL. These features collectively suggest a strong likelihood of clinically significant prostate cancer compared to typical cases with lower PSA levels and PSAD values."
+  },
+  {
+    "id": "9b7845c3-33a6-4e12-b7a3-20db503ee148",
+    "likelihood": "65%",
+    "encounter_note": "The elevated PSA level of 15.0 ng/mL is significantly above the normal range, which raises suspicion for prostate cancer. The PSAd of 0.18 ng/mL/mL suggests that the PSA elevation is not solely attributable to prostate enlargement since the prostate volume is high at 84.0 mL. Patients with elevated PSA levels and a PSAd greater than 0.15 have a higher likelihood of having clinically significant prostate cancer. However, other factors such as age and potential benign prostatic hyperplasia must also be considered, resulting in a moderate level of likelihood."
+  },
+  {
+    "id": "ca8253a9-76be-4b0b-baae-0a32a35d7a5a",
+    "likelihood": "40%",
+    "encounter_note": "Based on the patient's age and PSA level, there is a moderate likelihood of clinically significant prostate cancer. The PSA level of 6.3 ng/mL is slightly elevated, which can indicate potential malignancy, but it is not definitive. The PSAd of 0.16 is relatively low, suggesting that the prostate volume is likely not significantly obstructive or concerning. Further diagnostic evaluations, such as a biopsy, may be required for more precise assessment."
+  },
+  {
+    "id": "40cc3b6a-a54c-458b-9a5b-b55f0b8d4f65",
+    "likelihood": "75%",
+    "encounter_note": "The patient is a 64-year-old male with an elevated PSA level (23.0 ng/mL), which significantly increases the likelihood of prostate cancer. The PSA density of 0.36 ng/mL/mL is also above thresholds typically associated with malignancy, and a prostate volume of 64.0 mL, while not extremely large, still supports the context of concerning PSA levels. Similar cases show that elevated PSA values alone can lead to a higher likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "2e27aa92-570f-4fbc-b591-977befdfa851",
+    "likelihood": "65%",
+    "encounter_note": "The patient's age of 72 and elevated PSA level of 10.4 ng/mL indicate a higher risk for prostate cancer, as older age is a significant risk factor. Additionally, a PSA density of 0.22 ng/mL/mL suggests a greater likelihood of malignancy compared to lower densities. While the specific thresholds for clinically significant prostate cancer can vary, these combined factors suggest a significant likelihood."
+  },
+  {
+    "id": "491f5abf-8f93-44ac-9faf-ee2150c1c370",
+    "likelihood": "75%",
+    "encounter_note": "The patient is a 78-year-old male, which is a demographic with a higher risk of prostate cancer. A PSA level of 17.0 ng/mL is above the typical threshold, and despite a PSA density of 0.25, the significantly elevated PSA level strongly raises suspicion for clinically significant prostate cancer. The prostate volume of 68.49 mL is larger than average, which can affect PSA levels but does not negate the high PSA. Overall, these factors combined suggest a high likelihood."
+  },
+  {
+    "id": "cc0a9211-dd2f-4e62-9dd4-7ef36ce5f5ef",
+    "likelihood": "70%",
+    "encounter_note": "The patient's age (66 years) and a PSA level of 10.15 ng/mL, which is above the typical cutoff of 4.0 ng/mL, suggest a higher likelihood of clinically significant prostate cancer. Additionally, a PSA density of 0.14 ng/mL/mL is notable, especially with an enlarged prostate volume of 71.0 mL. Higher PSA density values are often associated with a greater likelihood of malignancy, further supporting the elevated risk profile."
+  },
+  {
+    "id": "2dea0697-3854-40b3-88bc-84388e7c5a0e",
+    "likelihood": "75%",
+    "encounter_note": "The patient is a 71-year-old male with an elevated PSA level of 21.0 ng/mL, which is significantly above the normal threshold, indicating a higher risk of prostate cancer. The prostate volume of 64.0 mL and a PSA density of 0.33 ng/mL per mL are suggestive of potential malignancy, as a higher PSA density often correlates with an increased likelihood of harboring clinically significant prostate cancer. These features align with known risk factors for prostate cancer, particularly age and elevated PSA levels."
+  },
+  {
+    "id": "113ab772-7d6f-4645-8678-f2c223260d5e",
+    "likelihood": "65%",
+    "encounter_note": "The patient's age and elevated PSA level indicate a higher risk for prostate cancer. While the PSA density is modest, the large prostate volume further complicates the assessment. Given these factors, there is a notable risk for clinically significant prostate cancer, but the exact likelihood is moderated by the PSA density."
+  },
+  {
+    "id": "04624fe9-a0fa-416e-8451-489314e6dab1",
+    "likelihood": "75%",
+    "encounter_note": "The patient's age (75 years) and elevated PSA level (18.0 ng/mL) suggest a higher risk for prostate cancer. The PSA density of 0.35 ng/mL/mL is also considered indicative of potential malignancy when coupled with a prostate volume of 52.0 mL. These features align with known risk factors for clinically significant prostate cancer, leading to a likelihood of 75%."
+  },
+  {
+    "id": "93d3ab92-52d2-400e-b5c8-fdfd0576bf51",
+    "likelihood": "30%",
+    "encounter_note": "The patient is a 61-year-old male with a PSA level of 6.1 ng/mL, which is above the normal range but not excessively high. A PSA density of 0.08 ng/mL/mL and a prostate volume of 73.0 mL indicate a relatively lower risk when compared to higher densities or volumes. While age and PSA levels can predict risk, the overall profile shows moderate indicators for clinically significant prostate cancer."
+  },
+  {
+    "id": "c1634fd4-c5ac-415a-950e-da08882c9114",
+    "likelihood": "65%",
+    "encounter_note": "The patient is a 62-year-old male with a moderately elevated PSA level (9.08 ng/mL) and a PSAd of 0.12 ng/mL/mL, which suggests a need for further evaluation. Generally, PSA levels above 4 ng/mL increase the likelihood of prostate cancer, and PSA density values above 0.15 ng/mL/mL are often considered indicative of clinically significant cancer. Here, PSA density is slightly lower, but the age and elevated PSA still contribute to a moderate likelihood of clinically significant disease."
+  },
+  {
+    "id": "dd6d8d11-2d6d-4054-bc99-0e9b05614aa8",
+    "likelihood": "80%",
+    "encounter_note": "The patient's age and elevated PSA level of 31.0 ng/mL are significant risk factors for clinically significant prostate cancer. The PSA density of 0.7 ng/mL/mL, while slightly elevated, indicates a higher likelihood of malignancy when combined with the high PSA level and the patient's age. These factors suggest a strong possibility of clinically significant prostate cancer."
+  },
+  {
+    "id": "e533ebad-e7cd-4159-850c-6ee9c24ddca9",
+    "likelihood": "75%",
+    "encounter_note": "The elevated PSA level of 29.6 ng/mL significantly exceeds the typical threshold associated with prostate cancer. Additionally, the PSA density of 0.34 ng/mL/mL, along with a prostate volume of 87.0 mL, suggests heightened concern for malignancy. Patients with higher PSA levels and densities often correlate with a greater likelihood of clinically significant prostate cancer, thereby justifying the 75% likelihood."
+  },
+  {
+    "id": "306257aa-7dc0-4090-b886-691ed94470b4",
+    "likelihood": "40%",
+    "encounter_note": "The patient's age and elevated PSA level indicate a risk for prostate cancer, as men over 50 are at higher risk. The PSA level of 7.5 ng/mL is above the commonly utilized threshold of 4.0 ng/mL, which raises concern. However, a PSA density of 0.34 ng/mL per mL is somewhat lower than the 0.75 ng/mL per mL threshold sometimes associated with increased cancer risk, suggesting less aggressiveness. Therefore, the combined information results in a moderate likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "4bc1f4fc-a1a7-4af4-b23b-49c36e9b2e1e",
+    "likelihood": "40%",
+    "encounter_note": "The elevated PSA level (8.5 ng/mL) suggests a potential risk for prostate cancer, and the PSA density of 0.07 ng/mL/mL indicates a lower likelihood of significant cancer given the large prostate volume of 133.0 mL. This combination of elevated PSA and high volume leads to a moderate likelihood of clinically significant prostate cancer, but the relatively lower PSA density may decrease this likelihood."
+  },
+  {
+    "id": "616b45d7-8c4c-409f-8085-1b10a88e2b28",
+    "likelihood": "35%",
+    "encounter_note": "The patient is a 62-year-old male with a moderately elevated PSA level of 6.7 ng/mL and a PSAd of 0.18 ng/mL/mL, which suggests some risk for clinically significant prostate cancer. While age and PSA levels are risk factors, a PSAd under 0.25 ng/mL/mL typically indicates a lower risk of significant disease. Therefore, the overall likelihood for clinically significant prostate cancer is intermediate."
+  },
+  {
+    "id": "27080655-0be3-488f-99de-d632e707bcdc",
+    "likelihood": "85%",
+    "encounter_note": "At 70 years of age, the patient is at an increased risk for prostate cancer. A PSA level of 17.0 ng/mL is significantly elevated, raising suspicion for malignancy. The PSA density of 0.23 ng/mL/mL, although lower than some thresholds indicating cancer, combined with the large prostate volume of 73.0 mL, suggests that the elevated PSA could be due to cancer rather than benign conditions. These features collectively indicate a high likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "0e3d74ad-b4a3-4e0f-ba47-95763e15f3d7",
+    "likelihood": "35%",
+    "encounter_note": "The patient is a 70-year-old male with an elevated PSA level of 8.4 ng/mL, which raises concern for prostate cancer. However, the PSAd of 0.1 ng/mL/mL suggests that the prostate volume is relatively high, and the PSA increase may be attributed to benign prostatic hyperplasia (BPH) rather than cancer. These factors combined provide a moderate likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "d58a1cb2-46d9-4bb3-af55-ad4538ac9ed7",
+    "likelihood": "75%",
+    "encounter_note": "The patient is a 65-year-old male with a PSA level of 9.2 ng/mL, which is elevated; typically, levels above 4.0 ng/mL raise suspicion for prostate cancer. A PSA density of 0.38 indicates a moderate risk, and given the prostate volume of 23.0 mL, the overall presentation suggests a significant likelihood of clinically significant prostate cancer compared to lower PSA levels and densities."
+  },
+  {
+    "id": "f9524d50-1b05-45b5-ab73-9f03dd32029f",
+    "likelihood": "25%",
+    "encounter_note": "The patient is 75 years old, which is a risk factor for prostate cancer. A PSA level of 4.8 ng/mL is slightly above the standard threshold of 4.0 ng/mL, but not significantly elevated. The PSA density of 0.12 ng/mL per mL is within a range that typically suggests a lower likelihood of malignant disease, as higher densities correlate with a higher likelihood of cancer. The prostate volume of 41.0 mL suggests a relatively normal size, which does not elevate the risk significantly. Overall, while there are some concerning factors, they do not strongly indicate clinically significant prostate cancer."
+  },
+  {
+    "id": "dfdce1ab-8dbe-4c44-b8e9-12392dcd6ff0",
+    "likelihood": "15%",
+    "encounter_note": "The PSA level of 2.3 ng/mL and a PSA density of 0.04 ng/mL/mL suggest a lower likelihood of clinically significant prostate cancer, especially with a prostate volume of 75.0 mL. Higher PSA levels and densities typically correlate with increased risk, but the values here indicate a relatively low likelihood."
+  },
+  {
+    "id": "9af1438a-5dd5-4867-8ae0-e0132efbbd8f",
+    "likelihood": "75%",
+    "encounter_note": "The patient's age (66 years) and elevated PSA level (9.7 ng/mL) suggest a higher likelihood of significant prostate cancer. The PSA density of 0.28 ng/mL/mL, while indicating a moderately elevated ratio, still requires consideration of prostate volume. Given these factors align with common indicators of clinically significant prostate cancer, the likelihood remains substantial."
+  },
+  {
+    "id": "f184435b-0563-41bc-81e0-342cff7f880b",
+    "likelihood": "35%",
+    "encounter_note": "The patient's age (71 years) and elevated PSA level (7.5 ng/mL) suggest an increased risk of prostate cancer; however, a PSA density of 0.36 ng/mL/mL and prostate volume of 22.0 mL indicate that the risk is lower than if the density were higher. This combination of factors places the likelihood of clinically significant prostate cancer at approximately 35%."
+  },
+  {
+    "id": "cfb222e7-09cf-4a1e-a6c4-4727f3c783f3",
+    "likelihood": "65%",
+    "encounter_note": "The patient's age and elevated PSA level (9.1 ng/mL) suggest an increased risk for prostate cancer. A PSA density of 0.11 ng/mL per mL, along with a prostate volume of 62.0 mL, also indicates a concerning PSA level relative to prostate size. These factors combined generally point towards a higher likelihood of clinically significant prostate cancer, but not definitive, hence a 65% likelihood."
+  },
+  {
+    "id": "2672b37a-1122-4e0a-b824-ab0e1ad95bdc",
+    "likelihood": "60%",
+    "encounter_note": "The patient is an elderly male with an elevated PSA level (10.66 ng/mL), which raises suspicion for prostate cancer. However, his PSA density (0.14 ng/mL/mL) is relatively low given the prostate volume of 77.0 mL, which could suggest less aggressive disease. Typically, a PSA density >0.15 is more indicative of significant pathology, hence the likelihood is moderated to 60%."
+  },
+  {
+    "id": "10460e7b-babd-4fe3-9c40-2ff4398739d7",
+    "likelihood": "85%",
+    "encounter_note": "The elevated PSA level of 38.0 ng/mL is significantly above the normal range, which suggests a high likelihood of prostate cancer. Additionally, a PSA density of 0.62 ng/mL per mL, combined with prostate volume of 61.0 mL, further indicates that the patient's prostate may harbor clinically significant cancer as higher densities are often associated with malignancy. Together, these factors align with typical features seen in cases of serious prostate cancer, leading to an estimated 85% likelihood."
+  },
+  {
+    "id": "7d36600f-bb07-47b9-8f6e-3c1959fb6bf6",
+    "likelihood": "70%",
+    "encounter_note": "The patient is a 56-year-old male with a PSA level of 15.0 ng/mL, which is elevated and indicates an increased risk for prostate cancer. The PSA density of 0.4 ng/mL per mL is elevated in relation to prostate volume, suggesting a greater likelihood of clinically significant disease. While age and PSA levels are strong indicators, prostate volume and density metrics also play a critical role in assessing risk. Collectively, these factors increase the likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "0ff34692-ab7b-422c-99b4-427fcddea1b4",
+    "likelihood": "30%",
+    "encounter_note": "The patient's PSA level of 5.5 ng/mL is above the normal range but not significantly elevated, suggesting elevated risk. The PSA density of 0.1 ng/mL/mL and prostate volume of 56.0 mL indicate that the likelihood of significant cancer is moderate. Similar cases show that while there is an increased risk with elevated PSA levels, the other metrics suggest a lower likelihood of clinically significant prostate cancer compared to higher PSA levels or densities."
+  },
+  {
+    "id": "7e350033-9b57-4105-8f9d-df7a3a37ae90",
+    "likelihood": "40%",
+    "encounter_note": "The patient's elevated serum PSA level of 12.16 ng/mL suggests an increased risk of prostate cancer, as normal levels are typically below 4.0 ng/mL. The PSA density of 0.16 ng/mL/mL is still within a reasonable range; however, higher densities can indicate a greater likelihood of malignancy. In older males, prostate volume also plays a role, and with a volume of 66.0 mL, there is a potential for benign prostatic hyperplasia to contribute to the elevated PSA. Therefore, while he is at increased risk due to the PSA level, other factors reduce that likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "f19c7e19-f4d3-4b53-ae6c-8f2e57fe255a",
+    "likelihood": "75%",
+    "encounter_note": "The patient is a 68-year-old male with elevated PSA levels (14.0 ng/mL), which is a common indicator for prostate cancer. The PSAd of 0.13 ng/mL/mL suggests that the PSA levels are relatively high compared to the prostate volume, which can be indicative of malignancy. Although age and PSA levels often correlate with higher prostate cancer risk, larger prostate volumes can sometimes result in lower PSAd values; however, the combination of high PSA and PSAd still maintains a significant likelihood of clinically relevant cancer."
+  },
+  {
+    "id": "21312bd5-6960-4a11-a566-2aca73368293",
+    "likelihood": "75%",
+    "encounter_note": "In older males, a PSA level over 10 ng/mL, especially in the context of a prostate volume of 61.0 mL and a PSA density of 0.19 ng/mL/mL, indicates a higher likelihood of clinically significant prostate cancer. While PSA density is on the lower end, the elevated PSA level paired with the patient's age elevates the likelihood of significant disease."
+  },
+  {
+    "id": "de0c1700-ed59-40d3-8dda-41dd53d0df86",
+    "likelihood": "25%",
+    "encounter_note": "The patient is a 54-year-old male with a PSA level of 4.4 ng/mL, which is elevated but not drastically high, and a PSAd of 0.11 ng/mL/mL, which is on the lower side for potential clinically significant cancer. The prostate volume of 36.0 mL also suggests a lower risk since larger volumes typically have higher PSAd values indicative of malignancy. Overall, while there is some risk, the combination of these factors suggests a lower likelihood of significant prostate cancer."
+  },
+  {
+    "id": "f6f6486b-af57-46d8-87c8-6e013513be4c",
+    "likelihood": "85%",
+    "encounter_note": "The patient is a 70-year-old male with a high PSA level of 18.4 ng/mL, which is significantly elevated. Additionally, the PSA density of 0.26 ng/mL/mL, combined with a prostate volume of 69.0 mL, suggests a higher likelihood of clinically significant prostate cancer. Generally, higher PSA levels and densities are associated with increased likelihood of malignancy."
+  },
+  {
+    "id": "9ce578f2-1df3-4a24-a09b-2f9d7b141ff8",
+    "likelihood": "65%",
+    "encounter_note": "The patient's PSA level of 8.9 ng/mL is elevated, suggesting potential prostate issues, and the PSAd of 0.36 indicates a moderate density which can be associated with prostate cancer. However, age and prostate volume may result in benign conditions as well. Therefore, while there is a notable risk, the clinical significance of the prostate cancer is not guaranteed."
+  },
+  {
+    "id": "7492e557-5a9a-480d-b096-9dd6cef7a4ad",
+    "likelihood": "40%",
+    "encounter_note": "The patient is a 67-year-old male with a PSA level of 7.5 ng/mL, which is above the typical threshold for concern. However, the PSAd of 0.11 ng/mL/mL suggests that the PSA elevation may be related to prostate volume rather than cancer alone. A prostate volume of 68.0 mL is larger than average, which can dilute the PSA concentration, thus potentially lowering the likelihood of cancer despite an elevated PSA. Therefore, while there's a moderate likelihood of clinically significant prostate cancer, the elevated prostate volume and PSAd decrease the likelihood compared to similar patients without these factors."
+  },
+  {
+    "id": "0ac23bd6-fb30-4899-9270-5cb78a6b342c",
+    "likelihood": "65%",
+    "encounter_note": "The patient's age (65 years) and PSA level (9.6 ng/mL) suggest an increased risk for prostate cancer, especially as the typical PSA cutoff for concern is often around 4.0 ng/mL. A PSAd of 0.23 ng/mL per mL is indicative of a potential malignancy, as higher values can correlate with significant disease. While prostate volume is within typical limits, these combined factors (age, elevated PSA and PSAd) lead to an estimated likelihood of 65% for clinically significant prostate cancer."
+  },
+  {
+    "id": "e4e08331-bf7b-406b-b38d-8e428e4c9b43",
+    "likelihood": "30%",
+    "encounter_note": "The patient's age and PSA level indicate a moderate risk for prostate cancer; however, the PSA density is relatively low, and prostate volume is larger than average, suggesting that while there is a risk, it is not definitively high. This combination leads to a moderate likelihood rather than a high likelihood."
+  },
+  {
+    "id": "f7688f07-b1a1-40a3-a4d7-4336b4b917fc",
+    "likelihood": "25%",
+    "encounter_note": "The patient's PSA level of 5.2 ng/mL is within the borderline range for prostate cancer, but considering the PSAd of 0.19 ng/mL/mL and a prostate volume of 27.0 mL, the risk remains lower. Similar cases with higher PSAd values or larger prostate volumes often indicate a higher likelihood of significant cancer, while this lower PSAd suggests a reduced likelihood of clinically significant disease."
+  },
+  {
+    "id": "e6137030-f2db-41f7-85d2-0bf9550fec9c",
+    "likelihood": "75%",
+    "encounter_note": "The patient's age (67 years) and elevated PSA level (11.7 ng/mL) are factors that increase the likelihood of clinically significant prostate cancer. The PSA density of 0.32 ng/mL per mL and prostate volume of 37.0 mL also suggest a higher risk, as a higher PSA density indicates a greater chance of cancer presence compared to lower densities. Overall, these features correspond with higher probabilities of significant disease."
+  },
+  {
+    "id": "6097bf94-d833-4ff9-a4ab-dc1673b3028a",
+    "likelihood": "25%",
+    "encounter_note": "The patient's age and serum PSA level are notable factors. While a PSA of 5.4 ng/mL is above the typical threshold for concern, the PSA density of 0.2 ng/mL/mL, combined with a prostate volume of 25.0 mL, indicates a lower likelihood of clinically significant prostate cancer compared to higher densities. Generally, lower PSA densities correlate with lower probabilities of significant cancer, contributing to the estimated likelihood."
+  },
+  {
+    "id": "1434e473-fd45-4d96-a022-2374bff904a2",
+    "likelihood": "85%",
+    "encounter_note": "The patient is a 70-year-old male, which is a demographic at higher risk for prostate cancer. The PSA level of 43.0 ng/mL is significantly elevated above the typical threshold, indicating a strong possibility of malignancy. A PSA density of 0.78 ng/mL per mL, when combined with the prostate volume of 55.0 mL, suggests that the PSA is not solely attributable to benign prostatic hyperplasia, further increasing the likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "fe96f29e-d476-4050-b9dc-1a0e2271e34e",
+    "likelihood": "25%",
+    "encounter_note": "The patient is 70 years old, which increases the risk of prostate cancer, but a PSA level of 6.1 ng/mL and a PSA density of 0.2 ng/mL/mL suggest a lower likelihood of clinically significant cancer. Generally, a higher PSA level or density would indicate a greater risk. Due to his age, there is still some risk, but the specific values provided suggest a moderate likelihood."
+  },
+  {
+    "id": "0b9064b3-627d-4c9d-8c32-519eec668924",
+    "likelihood": "75%",
+    "encounter_note": "The patient is an elderly male with a significantly elevated PSA level (25.86 ng/mL), which is above the normal threshold and associated with higher cancer likelihood. The PSA density of 0.22 ng/mL/mL, while somewhat elevated, should be interpreted in context with the large prostate volume of 118.0 mL. However, the combination of high PSA and the patient's age suggests a higher likelihood of clinically significant prostate cancer despite some mitigating factors present."
+  },
+  {
+    "id": "fd88841f-339f-4ba7-af7c-1ad7447cd0aa",
+    "likelihood": "75%",
+    "encounter_note": "The patient's age, elevated PSA level of 15.8 ng/mL, and PSA density of 0.25 ng/mL/mL suggest a significant likelihood of clinically significant prostate cancer. Typically, PSA levels above 10 ng/mL and a PSA density greater than 0.15 ng/mL/mL are associated with increased cancer risk. However, the large prostate volume may lower the risk slightly compared to smaller prostates with similar PSA levels."
+  },
+  {
+    "id": "7e8aa0f5-072c-41eb-b063-e118416868b2",
+    "likelihood": "65%",
+    "encounter_note": "The patient's age, elevated PSA level, and prostate volume suggest an increased risk of clinically significant prostate cancer. The PSA level of 9.2 ng/mL is above the normal range, and while the PSA density is relatively low, the large prostate volume (80.0 mL) can dilute the PSA. However, these factors combined typically indicate a moderate to high likelihood of clinically significant prostate cancer in men of this age."
+  },
+  {
+    "id": "892e891f-a2b5-400e-a0f7-a2be00085ef5",
+    "likelihood": "30%",
+    "encounter_note": "The patient's PSA level of 7.4 ng/mL is elevated, which raises suspicion for prostate cancer. However, the PSAd of 0.25 ng/mL/mL is relatively low, indicating that the PSA increase may be due to benign prostatic conditions rather than cancer. Clinically significant prostate cancer is more likely with higher PSAd values, suggesting a moderate likelihood of cancer in this case."
+  },
+  {
+    "id": "f73f0f0c-fe33-49c8-b4d3-78e2de980988",
+    "likelihood": "65%",
+    "encounter_note": "The patient is a 70-year-old male with an elevated PSA level of 17.0 ng/mL, which is above the typical threshold for concern. The PSA density of 0.35 ng/mL/mL suggests that the elevation is not solely due to bladder or benign prostatic conditions but may indicate malignancy, especially with a prostate volume of 48.89 mL. The combination of these factors strongly correlates with a likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "aef9f589-6db8-458e-a9fb-f2aedf016ea2",
+    "likelihood": "70%",
+    "encounter_note": "The patient is a 58-year-old male with a serum PSA level of 10.4 ng/mL, which is above the typical threshold of 4.0 ng/mL for concern. The PSA density of 0.25 ng/mL/mL is also a factor; generally, a PSA density above 0.15 ng/mL/mL raises concern for significant pathology. Given these features, there is a high likelihood of clinically significant prostate cancer, with similarities to other cases showing elevated PSA and concerning PSA density."
+  },
+  {
+    "id": "fc13022a-457e-47df-95b0-d4994dc96dbf",
+    "likelihood": "30%",
+    "encounter_note": "The patient’s PSA level of 7.5 ng/mL is elevated but not extremely high, and the PSA density is relatively low at 0.09 ng/mL/mL given the prostate volume of 85.0 mL. In older males, elevated PSA levels can be related to benign prostatic hyperplasia (BPH) as well as cancer. The combination of these factors suggests a moderate risk, but lower than average for clinically significant prostate cancer."
+  },
+  {
+    "id": "a815b803-d765-4c66-bbac-fb49e9155ea8",
+    "likelihood": "75%",
+    "encounter_note": "The patient is a 61-year-old male with a significantly elevated PSA level (18.0 ng/mL), which raises suspicion for prostate cancer. Additionally, a PSAd of 0.37 ng/mL/mL, while somewhat elevated, may indicate a higher risk for malignancy, especially given the prostate volume of 49.0 mL. Collectively, the high PSA and PSAd suggest a strong likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "6ba31e3d-c682-4d61-8bbc-e359120bb5a9",
+    "likelihood": "70%",
+    "encounter_note": "The patient has an elevated PSA level of 14.0 ng/mL, which is above the typical threshold for concern, and a PSAd of 0.21 ng/mL per mL, indicating significant prostate volume relative to PSA. While prostate volume influences PSA interpretation, the combination of elevated PSA and PSAd suggests a higher likelihood of clinically significant prostate cancer, leading to a likelihood of 70%."
+  },
+  {
+    "id": "0d108f63-4f66-46fb-88a9-b18c805f0f7c",
+    "likelihood": "65%",
+    "encounter_note": "At age 62, a male patient with a PSA level of 13.8 ng/mL, which is elevated, combined with a PSA density of 0.29 ng/mL per mL, indicates a potential for clinically significant prostate cancer. The prostate volume of 48.0 mL is within a reasonable range but contributes to the evaluation of PSA density. Elevated PSA levels and density suggest a higher likelihood compared to lower readings or smaller prostate volumes, but further diagnostic evaluations would be necessary for a definitive conclusion."
+  },
+  {
+    "id": "55304a4c-ba7d-4598-9913-1f479a7fe5f0",
+    "likelihood": "75%",
+    "encounter_note": "The patient's age, elevated PSA level, and PSAd value suggest a significant risk for prostate cancer. A PSA level above 10 ng/mL often correlates with higher probabilities of malignancy. Additionally, a PSAd greater than 0.15 ng/mL/mL can indicate a greater likelihood of clinically significant disease, further supporting this likelihood."
+  },
+  {
+    "id": "678c49d4-cf55-44e5-b7fe-f49852b95a22",
+    "likelihood": "75%",
+    "encounter_note": "The elevated PSA level of 19.0 ng/mL is significantly above the normal range, indicating a higher likelihood of prostate cancer. Additionally, the PSAd of 0.29 ng/mL per mL suggests a concerning ratio given the prostate volume of 65.0 mL. While age and PSA levels correlate with increased risk, the combination of these factors points towards a likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "bb8031ee-474b-49e1-a458-1f9726deb6a3",
+    "likelihood": "30%",
+    "encounter_note": "The patient's age (67 years) and male biological sex increase the likelihood of prostate cancer. A serum PSA level of 5.1 ng/mL is slightly elevated, and while the PSA density of 0.13 ng/mL/mL is lower than the typical threshold (0.15 ng/mL/mL) suggesting a reduced likelihood of clinically significant cancer, it remains a potential indicator due to the patient's age and PSA level. Therefore, the factors present indicate a moderate likelihood."
+  },
+  {
+    "id": "82daffb5-4ba8-4a4a-9291-4f3b2f2cdc36",
+    "likelihood": "30%",
+    "encounter_note": "The PSA level of 6.1 ng/mL is slightly elevated and, while PSA density and prostate volume can suggest a risk of prostate cancer, they do not confirm it. The patient's age and PSA characteristics place him in a moderate risk category, considering that higher PSA levels are generally more concerning."
+  },
+  {
+    "id": "64217050-ff0f-4c47-8aeb-1d2d1efece44",
+    "likelihood": "25%",
+    "encounter_note": "The patient is a 71-year-old male with a PSA level of 7.5 ng/mL, which is elevated but not exceedingly high, suggesting a moderate risk. The prostate volume is relatively large at 54.0 mL, which may dilute the PSA level, and the PSAd of 0.15 ng/mL/mL is below the commonly used threshold of 0.15, indicating a lower likelihood of clinically significant cancer. Thus, while there is a possibility of finding cancer, the values suggest a lower likelihood due to the size and density indicators."
+  },
+  {
+    "id": "8ab105e6-3543-4ea5-b9a2-acda01fac13a",
+    "likelihood": "15%",
+    "encounter_note": "In men over 65, a PSA level of 2.73 ng/mL is within the normal range but may still present a low risk of prostate cancer. The prostate-specific antigen density of 0.04 ng/mL per mL and the prostate volume of 64.0 mL suggest a relatively lower likelihood of clinically significant prostate cancer, as higher densities usually correlate with increased risk. However, individual factors and clinical evaluation are necessary for a comprehensive risk assessment."
+  },
+  {
+    "id": "f8e47c31-7345-4db3-8bcc-00c06f5c53e1",
+    "likelihood": "65%",
+    "encounter_note": "The patient's age and elevated PSA level (11.5 ng/mL) raise concern for clinically significant prostate cancer. Although a PSA density of 0.2 ng/mL per mL is considered low, the combination of his age, higher-than-normal PSA, and prostate volume of 61.0 mL suggest a moderate likelihood of harboring significant disease. Other factors like family history and previous biopsies would further refine this estimate."
+  },
+  {
+    "id": "72cff10c-a592-4a20-876b-dd8533811238",
+    "likelihood": "75%",
+    "encounter_note": "The patient's elevated PSA level of 17.2 ng/mL is significantly above the normal range, indicating a higher likelihood of prostate cancer. The PSA density of 0.12 ng/mL/mL, while on the lower end, combined with the large prostate volume of 136.0 mL, suggests that the elevated PSA is more likely to indicate clinically significant cancer rather than benign conditions. Thus, the context of high PSA and relatively high volume supports a 75% likelihood."
+  },
+  {
+    "id": "568f7ebe-c5bd-4f10-9cbd-9cfaa35412a5",
+    "likelihood": "25%",
+    "encounter_note": "The patient is a 72-year-old male with a PSA level of 4.8 ng/mL, which is slightly above the typical threshold of 4.0 ng/mL. The PSA density of 0.12 ng/mL/mL is relatively low, suggesting that the increase in PSA may not be solely due to cancer, especially in the context of a prostate volume of 41.0 mL. While age is a risk factor for prostate cancer, the PSA density being below the threshold of 0.15 ng/mL/mL reduces the likelihood of clinically significant cancer, leading to a conservative probabilistic estimation."
+  },
+  {
+    "id": "d689cd7d-076a-412e-bec2-18d50c40ab37",
+    "likelihood": "45%",
+    "encounter_note": "The patient is a 68-year-old male with a moderate PSA level (15.0 ng/mL) indicative of potential prostate issues. The PSA density of 0.22 ng/mL per mL is relatively low, which typically suggests a lower risk of prostate cancer; however, the patient's age and elevated PSA warrant further investigation. While neither the age nor the PSA values definitively indicate cancer, they do amplify concerns compared to lower values, leading to an estimated 45% likelihood of clinically significant prostate cancer."
+  },
+  {
+    "id": "984bad1d-44f0-4e8b-b41c-4ca4d5f19074",
+    "likelihood": "65%",
+    "encounter_note": "The PSA level of 10.24 ng/mL is moderately elevated, and the PSAd of 0.27 ng/mL/mL indicates a significant prostate volume. While these factors suggest an increased risk for clinically significant prostate cancer, other clinical parameters such as a digital rectal exam or imaging results are necessary for definitive assessment. The combination of these features aligns with existing literature suggesting a moderate likelihood of significant malignancy."
+  },
+  {
+    "id": "85d137db-079e-47f1-be2b-77a23079f323",
+    "likelihood": "25%",
+    "encounter_note": "The patient's age and elevated PSA level suggest an increased risk of prostate cancer. However, a PSA value of 5.4 ng/mL with a PSAd of 0.05 ng/mL/mL in combination with a large prostate volume (103.0 mL) is typically indicative of benign prostatic hyperplasia (BPH). Therefore, while there is a notable likelihood of clinically significant prostate cancer, it is somewhat mitigated by the benign features, leading to a lower overall likelihood."
+  },
+  {
+    "id": "d441ab3b-6cb3-41e5-99bd-21f192095a41",
+    "likelihood": "75%",
+    "encounter_note": "At 81 years of age, and with a serum PSA level of 21.0 ng/mL, the patient shows significantly elevated PSA, which is one marker that suggests a higher likelihood of clinically significant prostate cancer. The PSA density of 0.24 ng/mL/mL, although not the highest, combined with an enlarged prostate volume of 86.0 mL, increases the likelihood. These factors typically correlate with a higher risk for clinically significant disease compared to lower PSA levels and smaller prostate volumes."
+  },
+  {
+    "id": "5a54a6f8-e562-4a1a-8911-ce20c4994bae",
+    "likelihood": "65%",
+    "encounter_note": "The patient's PSA level of 12.0 ng/mL is elevated, and when coupled with a PSA density of 0.28 ng/mL/mL and a prostate volume of 42.0 mL, it suggests a higher likelihood of clinically significant prostate cancer. Similar cases with elevated PSA levels and moderate PSA density often lead to suspicion of malignancy, while lower levels and densities typically correlate with benign conditions."
+  },
+  {
+    "id": "6573b24e-1ff9-43ab-9c7e-a2aaf857d23a",
+    "likelihood": "35%",
+    "encounter_note": "The patient's age and elevated PSA level suggest an increased risk for prostate cancer, but the PSA density (PSAd) and prostate volume indicate that while there is a likelihood of cancer, it is not definitively high. Typically, a PSAd greater than 0.15 ng/mL/mL may suggest a greater concern for clinically significant cancer, thus placing this patient's likelihood in a moderate range."
+  },
+  {
+    "id": "782291d2-c7a0-40c4-8b62-f39c12e82ba9",
+    "likelihood": "75%",
+    "encounter_note": "The patient's age and elevated PSA level suggest a higher risk for prostate cancer. A PSA level above 10 ng/mL is often associated with an increased likelihood of clinically significant disease. The PSA density of 0.43 ng/mL/mL, although not extremely high, still indicates potential concern. Coupled with the patient's age, these factors align with typical presentations that have a significant likelihood of harboring clinically relevant prostate cancer."
+  },
+  {
+    "id": "aa8d8f5a-ebf5-4386-96a8-18cba884b4f1",
+    "likelihood": "75%",
+    "encounter_note": "The patient's age (69 years) and elevated PSA level (16.2 ng/mL) indicate a higher likelihood of clinically significant prostate cancer, as older males often have increased cancer risk. Although the PSAd of 0.2 ng/mL per mL is relatively low, the combination of high PSA and increased prostate volume (82.0 mL) suggests potential malignancy, thus leading to a likelihood of 75%."
+  },
+  {
+    "id": "49672341-2086-473c-b472-591c21443676",
+    "likelihood": "25%",
+    "encounter_note": "The patient's PSA level of 4.1 ng/mL is considered slightly elevated, but not high enough to definitively indicate clinically significant prostate cancer. A PSA density of 0.13 ng/mL/mL is lower than the commonly cited threshold of 0.15 ng/mL/mL, which suggests a lower likelihood of significant disease presence. Therefore, while there is a possibility of prostate cancer, the likelihood of it being clinically significant is reduced."
+  },
+  {
+    "id": "2fc6d53a-2afb-403f-994c-9d8963b9e7cb",
+    "likelihood": "65%",
+    "encounter_note": "The patient is a 75-year-old male with a moderately elevated PSA level (10.0 ng/mL) and a calculated PSA density of 0.2 ng/mL/mL based on a prostate volume of 44.0 mL. While the PSA level suggests a potential risk for prostate cancer, the PSA density indicates that the prostate is not overly swollen in relation to the PSA level. Generally, a greater PSA density can raise suspicion for cancer. Considering the PSA level and age, there is a significant likelihood of clinically significant prostate cancer, but the overall risk is moderated by the PSA density."
+  },
+  {
+    "id": "aabebf18-55d5-4b94-b0fb-20bc70f10706",
+    "likelihood": "30%",
+    "encounter_note": "The patient's PSA level and PSAd suggest an elevated risk for prostate cancer; however, the PSA level of 9.0 ng/mL is not distinctly high for indicating clinically significant cancer. Additionally, the prostate volume of 58.0 mL, when considered with the PSAd, indicates a lower likelihood of malignancy compared to smaller prostate sizes, which typically correlate with higher cancer risk at lower PSA levels."
+  },
+  {
+    "id": "9429f356-5a43-448d-94c3-b1704cadb4c3",
+    "likelihood": "35%",
+    "encounter_note": "The patient's PSA level of 9.0 ng/mL is elevated, which raises concern for prostate cancer; however, a PSA density of 0.18 ng/mL/mL suggests a lower risk, as a higher density typically indicates a greater likelihood of significant cancer. The prostate volume of 51.0 mL is within a normal range, suggesting that benign prostatic conditions may also be influencing PSA levels."
+  },
+  {
+    "id": "9d612fcf-c6d2-4442-b583-693bcce9b401",
+    "likelihood": "65%",
+    "encounter_note": "The patient's age and elevated PSA level (above 4 ng/mL) raise concern for prostate cancer. A PSA density of 0.13 ng/mL/mL is somewhat elevated, especially given the prostate volume of 59.0 mL. While these factors indicate a higher likelihood than average, they do not definitively confirm prostate cancer, leading to a likelihood of 65% for clinically significant prostate cancer."
+  },
+  {
+    "id": "45e5d79d-4179-46c1-a574-d170f557838f",
+    "likelihood": "75%",
+    "encounter_note": "At 67 years of age, males are at increased risk for prostate cancer. A PSA level of 12.7 ng/mL is elevated, as normal levels are generally under 4.0 ng/mL. Additionally, a PSAd of 0.15 ng/mL/mL further supports concern for the presence of clinically significant prostate cancer given that higher values typically correlate with a greater likelihood of malignancy. However, without additional clinical details or biopsy results, this estimate remains probabilistic."
+  },
+  {
+    "id": "8ef1224f-8f99-4de7-bf1a-ba365f751628",
+    "likelihood": "30%",
+    "encounter_note": "The patient is an older male with an elevated PSA level and a moderate PSA density, which suggests a potential risk for prostate cancer. However, age and PSA alone are not definitive for clinically significant prostate cancer, making the likelihood lower than more advanced cases with higher PSA levels or density."
+  },
+  {
+    "id": "51161d6f-40ed-47bc-9d0d-41e5324d8d87",
+    "likelihood": "65%",
+    "encounter_note": "The patient's elevated PSA level of 12.0 ng/mL suggests an increased likelihood of prostate cancer, particularly given that a level above 4 ng/mL is typically considered abnormal. Additionally, while the PSA density of 0.31 ng/mL/mL is somewhat elevated, it is not exceedingly high. The prostate volume of 39.06 mL falls within a non-remarkable range. These factors collectively indicate a moderate to high likelihood of clinically significant prostate cancer, hence the estimated likelihood of 65%."
+  },
+  {
+    "id": "4c02cd1c-068a-4ee2-ad72-2373d5b592b8",
+    "likelihood": "45%",
+    "encounter_note": "The patient's age and PSA level indicate an increased risk of prostate cancer, but the PSA density and prostate volume suggest that the risk is moderate. While a PSA level above 4 ng/mL is concerning, a density under 0.5 ng/mL/mL and a prostate volume of 24.0 mL point to a lower likelihood of clinically significant cancer compared to higher density readings."
+  },
+  {
+    "id": "16f4bd26-d9f0-43f0-9108-3343f946f7ba",
+    "likelihood": "75%",
+    "encounter_note": "The patient is a 66-year-old male with a PSA level of 15.9 ng/mL, which is elevated compared to normal levels typically below 4 ng/mL. The PSA density of 0.11 ng/mL/mL, given the large prostate volume of 148.0 mL, suggests that while the PSA is high, the density relative to prostate volume is moderate, which can complicate the assessment. However, higher PSA levels are generally associated with a greater likelihood of clinically significant prostate cancer. Therefore, the combination of elevated PSA and substantial prostate volume increases the likelihood of significant cancer presence, hence a 75% likelihood estimation."
+  },
+  {
+    "id": "40a52839-631e-43a3-b65c-9efc875b5597",
+    "likelihood": "40%",
+    "encounter_note": "The patient is a 66-year-old male with a moderately elevated PSA level (9.1 ng/mL) and a PSAd of 0.27 ng/mL per mL, which suggests a risk for clinically significant prostate cancer. Although the PSA level is elevated, the PSAd is relatively low given the prostate volume of 33.0 mL, indicating that while there is a higher chance of cancer compared to normal PSA levels, the likelihood remains moderate due to the specifics of the PSAd and volume."
+  },
+  {
+    "id": "5cd964e5-3db4-4118-8927-b3d7fa2d2d87",
+    "likelihood": "75%",
+    "encounter_note": "The patient's elevated PSA level of 31.0 ng/mL is significantly higher than normal levels, indicating a strong concern for prostate cancer. Additionally, the PSA density of 0.47 ng/mL per mL, given the prostate volume of 66.0 mL, is elevated, further suggesting the possibility of clinically significant cancer. These features align with established patterns in higher probabilities of prostate cancer diagnoses."
+  },
+  {
+    "id": "7ddfc0bc-3312-408c-b845-5b4d84fbb10a",
+    "likelihood": "25%",
+    "encounter_note": "At age 51, the patient falls into a higher risk category for prostate cancer. A PSA level of 6.3 ng/mL is above the typical threshold, suggesting a potential for malignancy. However, the prostate volume of 28.0 mL and PSAd of 0.22 ng/mL per mL indicate lower density of cancer relative to the volume. These factors, combined, suggest a moderate likelihood of clinically significant prostate cancer rather than a high one."
+  },
+  {
+    "id": "f24a478c-762b-4a17-9536-69ed2b5acead",
+    "likelihood": "35%",
+    "encounter_note": "A PSA level of 5.0 ng/mL is at the borderline of normal and elevated, while a PSAd of 0.07 ng/mL/mL is relatively low given the prostate volume of 72.0 mL. This suggests that while there is some potential indication of prostate cancer, the overall profile does not strongly indicate a high likelihood of clinically significant disease, similar to cases with lower PSA levels or lower prostate volumes."
+  },
+  {
+    "id": "7e95bc0d-cf77-4a3b-ae43-3abba225b801",
+    "likelihood": "75%",
+    "encounter_note": "The elevated PSA level of 19.18 ng/mL in a 73-year-old male suggests a high likelihood of clinically significant prostate cancer, as levels above 10 ng/mL are often associated with malignancy. Additionally, the PSA density of 0.34 ng/mL/mL indicates a concerning ratio given the prostate volume of 57.0 mL, reinforcing the suspicion of significant disease. While not definitive, these features commonly correlate with a higher likelihood of prostate cancer presence."
+  },
+  {
+    "id": "20d38340-3b3a-4e1c-92eb-479c4161f832",
+    "likelihood": "25%",
+    "encounter_note": "The patient is at an elevated risk for clinically significant prostate cancer due to the PSA level of 7.6 ng/mL, which is above the normal threshold. However, his prostate volume of 106.0 mL results in a lower PSA density (PSAd) of 0.08 ng/mL/mL, which is considered less concerning. Generally, while a higher PSA indicates a greater risk, the combination with a lower PSAd and larger prostate volume suggests a lower overall likelihood compared to patients with similar PSA levels but better PSAd ratios."
+  },
+  {
+    "id": "6033e02f-b119-4e58-9235-98bc8e2d6ed1",
+    "likelihood": "30%",
+    "encounter_note": "The patient's age and elevated PSA level indicate a higher risk for prostate cancer. However, the PSA density of 0.11 ng/mL/mL is relatively low given the prostate volume of 63.0 mL, suggesting that the risk is mitigated somewhat by the prostate size and density. Therefore, the likelihood of clinically significant prostate cancer is moderate."
+  },
+  {
+    "id": "1cf80a49-dd7a-4714-b524-dd349c43f961",
+    "likelihood": "25%",
+    "encounter_note": "The patient's age and PSA level suggest an increased risk for prostate cancer, but the PSA density and prostate volume are relatively low. Similar cases have shown that a higher PSA density typically correlates with a higher likelihood of clinically significant cancer. Given these mixed factors, the likelihood is moderate."
+  },
+  {
+    "id": "81622afd-68ab-4c52-a63d-b867b92e0636",
+    "likelihood": "65%",
+    "encounter_note": "The patient is a 54-year-old male with a PSA level of 8.6 ng/mL, which is above the typical threshold for concern. The PSA density of 0.21 ng/mL/mL suggests a moderately elevated level considering the prostate volume of 44.0 mL. These factors collectively indicate a medium to high likelihood of clinically significant prostate cancer, as elevated PSA and PSA density often correlate with the presence of cancer."
+  },
+  {
+    "id": "12df5210-b629-438a-bf7b-98295c5860b2",
+    "likelihood": "85%",
+    "encounter_note": "The patient's elevated PSA level of 17.8 ng/mL is significantly higher than normal, suggesting a higher likelihood of prostate cancer. Additionally, a PSA density of 0.26 ng/mL/mL combined with a prostate volume of 70.0 mL indicates a concerning level of PSA relative to the gland size, which often correlates with the presence of clinically significant cancer."
+  }
+]
